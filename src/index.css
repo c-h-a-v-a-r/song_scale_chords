@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100dvh;
+    background-color: #09090b;
+    color: #fafafa;
+    touch-action: manipulation;
+  }
+}
+
+/* Hide scrollbars cleanly for horizontal chord tape on mobile & desktop */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
